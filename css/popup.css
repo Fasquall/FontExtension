@@ -1,0 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;600;800&display=swap');
+
+body {
+    width: 250px;
+    padding: 10px;
+    font-family: 'Baloo 2', sans-serif;
+    text-align: center;
+}
+
+.logo {
+    width: 150px;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: -20px;
+}
+
+input {
+    width: 90%;
+    margin: 5px 0;
+    padding: 5px;
+}
+
+button {
+    margin: 5px;
+    padding: 5px;
+    width: 90%;
+}
